@@ -1,0 +1,4 @@
+this is the file of practical6
+feature 1 branch added 
+feature 2 branch added
+feature 3 braach added
